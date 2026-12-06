@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Rohe Einheiten gegen gleich gewichtete Größen und die Wurzel beim Niederschlag">
+<rect width="940" height="440" rx="12" fill="#ffffff"/>
+<text x="28.0" y="40.0" font-size="19" fill="#1f2933" font-weight="600">Grad, Millimeter, Meter – wer zählt im Training?</text>
+<text x="28.0" y="64.0" font-size="13.5" fill="#5f6b7a">Ein Netz mit 25 Ausgaben, Vorlage Medium, 2 000 Schritte. Links je drei Läufe, rechts ein Lauf.</text>
+<text x="30" y="102" font-size="14" fill="#1f2933" font-weight="600">Fehler in Prozent der Streuung der Daten</text>
+<line x1="70" y1="330.0" x2="470" y2="330.0" stroke="#e3e8ef"/>
+<text x="64" y="334.0" font-size="11" fill="#5f6b7a" text-anchor="end">0 %</text>
+<line x1="70" y1="280.0" x2="470" y2="280.0" stroke="#e3e8ef"/>
+<text x="64" y="284.0" font-size="11" fill="#5f6b7a" text-anchor="end">20 %</text>
+<line x1="70" y1="230.0" x2="470" y2="230.0" stroke="#e3e8ef"/>
+<text x="64" y="234.0" font-size="11" fill="#5f6b7a" text-anchor="end">40 %</text>
+<line x1="70" y1="180.0" x2="470" y2="180.0" stroke="#e3e8ef"/>
+<text x="64" y="184.0" font-size="11" fill="#5f6b7a" text-anchor="end">60 %</text>
+<line x1="70" y1="130.0" x2="470" y2="130.0" stroke="#e3e8ef"/>
+<text x="64" y="134.0" font-size="11" fill="#5f6b7a" text-anchor="end">80 %</text>
+<rect x="90" y="137.1" width="42" height="192.9" fill="#c0392b"/>
+<text x="111" y="131.1" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">77 %</text>
+<rect x="140" y="313.0" width="42" height="17.0" fill="#2b6cb0"/>
+<text x="161" y="307.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">7 %</text>
+<text x="136" y="348" font-size="12.5" fill="#1f2933" text-anchor="middle">Temperatur</text>
+<rect x="220" y="157.6" width="42" height="172.4" fill="#c0392b"/>
+<text x="241" y="151.6" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">69 %</text>
+<rect x="270" y="294.9" width="42" height="35.1" fill="#2b6cb0"/>
+<text x="291" y="288.9" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">14 %</text>
+<text x="266" y="348" font-size="12.5" fill="#1f2933" text-anchor="middle">Niederschlag</text>
+<rect x="350" y="311.6" width="42" height="18.4" fill="#c0392b"/>
+<text x="371" y="305.6" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">7 %</text>
+<rect x="400" y="307.6" width="42" height="22.4" fill="#2b6cb0"/>
+<text x="421" y="301.6" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">9 %</text>
+<text x="396" y="348" font-size="12.5" fill="#1f2933" text-anchor="middle">Höhe</text>
+<line x1="70" y1="330.0" x2="470" y2="330.0" stroke="#9aa5b1"/>
+<rect x="70" y="369" width="14" height="14" fill="#c0392b"/>
+<text x="90" y="380" font-size="12.5" fill="#1f2933">rohe Einheiten: °C, mm, m</text>
+<rect x="270" y="369" width="14" height="14" fill="#2b6cb0"/>
+<text x="290" y="380" font-size="12.5" fill="#1f2933">jede Größe auf Streuung 1</text>
+<text x="70" y="404" font-size="12" fill="#5f6b7a">Streuung: 20,5 °C · 79 mm · 958 m</text>
+<line x1="510" y1="96" x2="510" y2="410" stroke="#e3e8ef" stroke-width="1.5"/>
+<text x="540" y="102" font-size="14" fill="#1f2933" font-weight="600">Niederschlag: mit oder ohne Wurzel</text>
+<text x="540" y="134" font-size="12.5" fill="#1f2933" font-weight="600"></text>
+<text x="810" y="134" font-size="12.5" fill="#c0392b" text-anchor="end" font-weight="600">ohne Wurzel</text>
+<text x="910" y="134" font-size="12.5" fill="#2b6cb0" text-anchor="end" font-weight="600">mit Wurzel</text>
+<line x1="540" y1="148" x2="910" y2="148" stroke="#e3e8ef"/>
+<text x="540" y="172" font-size="12.5" fill="#1f2933">RMSE aller Monate</text>
+<text x="810" y="172" font-size="12.5" fill="#c0392b" text-anchor="end">9,8 mm</text>
+<text x="910" y="172" font-size="12.5" fill="#2b6cb0" text-anchor="end">11,1 mm</text>
+<line x1="540" y1="186" x2="910" y2="186" stroke="#e3e8ef"/>
+<text x="540" y="210" font-size="12.5" fill="#1f2933">Fehler im Jahr, Trockengebiete*</text>
+<text x="810" y="210" font-size="12.5" fill="#c0392b" text-anchor="end">21 %</text>
+<text x="910" y="210" font-size="12.5" fill="#2b6cb0" text-anchor="end">7 %</text>
+<line x1="540" y1="224" x2="910" y2="224" stroke="#e3e8ef"/>
+<text x="540" y="248" font-size="12.5" fill="#1f2933">Fehler im Jahr, alle Zellen*</text>
+<text x="810" y="248" font-size="12.5" fill="#c0392b" text-anchor="end">6,6 %</text>
+<text x="910" y="248" font-size="12.5" fill="#2b6cb0" text-anchor="end">4,4 %</text>
+<line x1="540" y1="262" x2="910" y2="262" stroke="#e3e8ef"/>
+<text x="540" y="286" font-size="12.5" fill="#1f2933">Monate mit negativem Regen</text>
+<text x="810" y="286" font-size="12.5" fill="#c0392b" text-anchor="end">80 483</text>
+<text x="910" y="286" font-size="12.5" fill="#2b6cb0" text-anchor="end">0</text>
+<text x="540" y="326" font-size="11.5" fill="#5f6b7a">* Median der Abweichung des Jahresniederschlags;</text>
+<text x="540" y="342" font-size="11.5" fill="#5f6b7a">Trockengebiete: unter 250 mm im Jahr, gut ein Viertel der Landfläche.</text>
+</svg>

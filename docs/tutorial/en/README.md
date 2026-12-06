@@ -62,6 +62,14 @@ These chapters leave the sphere: one square kilometre of Regensburg's old town a
 15. [Buildings as a 3D field](15-gebaeude-als-3d-feld.md)
 16. [Gaussian splatting](16-gaussian-splatting.md)
 
+### Climate
+
+These chapters return to climate data and add something new: time as a fourth input, several quantities in one network and measuring stations instead of a grid.
+
+17. [Time series: warming since 1950](17-zeitreihen.md)
+18. [Several climate quantities in one network](18-klimagroessen.md)
+19. [Weather stations: network against kriging](19-wetterstationen.md)
+
 **Appendix**
 
 - [Measurements](anhang-messungen.md)

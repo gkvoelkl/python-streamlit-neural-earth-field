@@ -94,6 +94,9 @@ Einige Kapitel enthalten eigene Messungen für eine bestimmte Frage. Sie wurden 
 | [14](14-orthofotos-in-utm.md) | Luftbild als Netz f(E, N) gegen JPEG gleicher Größe: PSNR nach 1 000, 3 000 und 6 000 Schritten | Orthofoto DOP40, 1 250 × 1 250 Pixel; *Small* drei Läufe, sonst meist ein Lauf |
 | [15](15-gebaeude-als-3d-feld.md) | Gebäude als Abstandsfeld: IoU und Versatz der Oberfläche; Begrenzung des Abstands | LoD2, 300 m × 300 m um den Dom, 1-m-Gitter; drei Läufe je Einstellung |
 | [16](16-gaussian-splatting.md) | Gaußglocken gegen Netz und JPEG bei gleicher Dateigröße: PSNR des Luftbilds, IoU und Versatz der Gebäude | wie Kapitel 14 und 15; je ein Lauf |
+| [17](17-zeitreihen.md) | Netz f(x, y, z, t) gegen eine Gerade je Zelle: einzelne Monate, Kurve der Erdtemperatur, Trendkarte; nur 2025 gegen 1950 bis 2026 | GISTEMP 2° × 2°, Januar 1950 bis September 2026; *Small*, *Medium*, *Large* mit 2 000 und 6 000 Schritten; je ein Lauf |
+| [18](18-klimagroessen.md) | Ein Netz mit 25 Ausgaben gegen drei getrennte Netze mit zusammen gleich vielen Gewichten; gemeinsamer Maßstab und Wurzel beim Niederschlag | University of Delaware 1981–2010 und ETOPO 2022, 0,5°; 2 000 und 6 000 Schritte; drei Läufe je Zeile |
+| [19](19-wetterstationen.md) | Mittelwert, IDW, Kriging und Netz, mit und ohne Höhe: RMSE an Teststationen; Fehler über die Zahl der Schritte; Erwärmung von 1961–1990 auf 1991–2020 | 1 090 Stationen des DWD, je ein Fünftel als Teststationen; zehn Aufteilungen; Netz mit 1 000 Schritten |
 
 Die Zahlen in den Kapiteln weichen deshalb um einige Meter von der Haupttabelle ab. Zum Beispiel hat das Standardbeispiel in Kapitel 10 einen gewichteten RMSE von 245 m, *Fourier MLP + context field* 191 m statt 186 m; in Kapitel 8 stehen 245 m und 185 m. Solche Unterschiede liegen im Bereich der Schwankung von Lauf zu Lauf.
 
@@ -118,6 +121,6 @@ Ein einzelner Lauf in der App wird nicht genau dieselben Zahlen liefern wie hier
 
 ---
 
-[Übersicht](README.md) · Zurück: [Kapitel 16 · Gaussian Splatting](16-gaussian-splatting.md)
+[Übersicht](README.md) · Zurück: [Kapitel 19 · Wetterstationen: Netz gegen Kriging](19-wetterstationen.md)
 
 *Dieses Tutorial wurde von Gerhard Völkl unter Verwendung von Claude Code (Anthropic) erstellt. Es soll helfen, mehr über das Thema „Geodaten in neuronalen Netzen speichern“ zu lernen. Verbesserungsvorschläge gerne an gkvoelkl@nelson-games.de.*
