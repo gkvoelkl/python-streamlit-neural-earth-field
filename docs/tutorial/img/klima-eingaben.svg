@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Die drei Eingaben des Klima-Netzes: Ort, Datum und Jahreszeit">
+<rect width="940" height="430" rx="12" fill="#ffffff"/>
+<text x="28.0" y="40.0" font-size="19" fill="#1f2933" text-anchor="start" font-weight="600">Ort, Datum, Jahreszeit – eine Abweichung</text>
+<text x="28.0" y="64.0" font-size="13.5" fill="#5f6b7a" text-anchor="start">Das Netz bekommt drei Dinge und gibt eine Zahl aus: wie viel wärmer oder kälter es dort in diesem Monat war als 1951–1980.</text>
+<rect x="28" y="92" width="250" height="96" rx="10" fill="#f3f4f6" stroke="#e4e7eb" stroke-width="1.5"/>
+<circle cx="76" cy="140" r="30" fill="#eaf2fb" stroke="#2b6cb0" stroke-width="1.5"/>
+<ellipse cx="76" cy="140" rx="30" ry="10" fill="none" stroke="#2b6cb0" stroke-width="1"/>
+<line x1="76" x2="76" y1="110" y2="170" stroke="#2b6cb0" stroke-width="1"/>
+<circle cx="92" cy="128" r="4" fill="#e8833a"/>
+<text x="120" y="126" font-size="14" fill="#1f2933" font-weight="600">1 · Ort</text>
+<text x="120" y="146" font-size="12" fill="#5f6b7a">Punkt auf der Kugel (x, y, z)</text>
+<text x="120" y="164" font-size="12" fill="#5f6b7a">wie in Kapitel 4 und 5</text>
+<rect x="28" y="204" width="250" height="96" rx="10" fill="#f3f4f6" stroke="#e4e7eb" stroke-width="1.5"/>
+<line x1="44" x2="262" y1="252" y2="252" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="44" x2="44" y1="247" y2="257" stroke="#1f2933" stroke-width="1.5"/>
+<text x="44" y="272" font-size="11.5" fill="#5f6b7a" text-anchor="middle">1950</text>
+<line x1="153" x2="153" y1="247" y2="257" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="262" x2="262" y1="247" y2="257" stroke="#1f2933" stroke-width="1.5"/>
+<text x="262" y="272" font-size="11.5" fill="#5f6b7a" text-anchor="middle">2026</text>
+<text x="44" y="290" font-size="11.5" fill="#5f6b7a">−1</text><text x="262" y="290" font-size="11.5" fill="#5f6b7a" text-anchor="end">+1</text>
+<circle cx="218" cy="252" r="5" fill="#e8833a"/>
+<text x="44" y="228" font-size="14" fill="#1f2933" font-weight="600">2 · Datum</text>
+<text x="150" y="228" font-size="12" fill="#5f6b7a">921 Monate, einer nach dem anderen</text>
+<rect x="28" y="316" width="250" height="96" rx="10" fill="#f3f4f6" stroke="#e4e7eb" stroke-width="1.5"/>
+<circle cx="76" cy="364" r="32" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<circle cx="76.0" cy="332.0" r="2.2" fill="#1f2933"/>
+<text x="76.0" y="325.0" font-size="9.5" fill="#5f6b7a" text-anchor="middle">J</text>
+<circle cx="92.0" cy="336.3" r="2.2" fill="#1f2933"/>
+<text x="97.5" y="330.8" font-size="9.5" fill="#5f6b7a" text-anchor="middle">F</text>
+<circle cx="103.7" cy="348.0" r="2.2" fill="#1f2933"/>
+<text x="113.2" y="346.5" font-size="9.5" fill="#5f6b7a" text-anchor="middle">M</text>
+<circle cx="108.0" cy="364.0" r="2.2" fill="#1f2933"/>
+<text x="119.0" y="368.0" font-size="9.5" fill="#5f6b7a" text-anchor="middle">A</text>
+<circle cx="103.7" cy="380.0" r="2.2" fill="#1f2933"/>
+<text x="113.2" y="389.5" font-size="9.5" fill="#5f6b7a" text-anchor="middle">M</text>
+<circle cx="92.0" cy="391.7" r="2.2" fill="#1f2933"/>
+<text x="97.5" y="405.2" font-size="9.5" fill="#5f6b7a" text-anchor="middle">J</text>
+<circle cx="76.0" cy="396.0" r="2.2" fill="#1f2933"/>
+<text x="76.0" y="411.0" font-size="9.5" fill="#5f6b7a" text-anchor="middle">J</text>
+<circle cx="60.0" cy="391.7" r="2.2" fill="#1f2933"/>
+<text x="54.5" y="405.2" font-size="9.5" fill="#5f6b7a" text-anchor="middle">A</text>
+<circle cx="48.3" cy="380.0" r="2.2" fill="#1f2933"/>
+<text x="38.8" y="389.5" font-size="9.5" fill="#5f6b7a" text-anchor="middle">S</text>
+<circle cx="44.0" cy="364.0" r="2.2" fill="#1f2933"/>
+<text x="33.0" y="368.0" font-size="9.5" fill="#5f6b7a" text-anchor="middle">O</text>
+<circle cx="48.3" cy="348.0" r="2.2" fill="#1f2933"/>
+<text x="38.8" y="346.5" font-size="9.5" fill="#5f6b7a" text-anchor="middle">N</text>
+<circle cx="60.0" cy="336.3" r="2.2" fill="#1f2933"/>
+<text x="54.5" y="330.8" font-size="9.5" fill="#5f6b7a" text-anchor="middle">D</text>
+<circle cx="76.0" cy="396.0" r="5" fill="#e8833a"/>
+<text x="128" y="350" font-size="14" fill="#1f2933" font-weight="600">3 · Jahreszeit</text>
+<text x="128" y="370" font-size="12" fill="#5f6b7a">Monat als Punkt auf einem Kreis:</text>
+<text x="128" y="388" font-size="12" fill="#5f6b7a">Dezember liegt neben Januar</text>
+<line x1="278" x2="372" y1="140" y2="252" stroke="#5f6b7a" stroke-width="1.6"/>
+<line x1="278" x2="372" y1="252" y2="252" stroke="#5f6b7a" stroke-width="1.6"/>
+<line x1="278" x2="372" y1="364" y2="252" stroke="#5f6b7a" stroke-width="1.6"/>
+<polygon points="380,252 370,246 371,258" fill="#5f6b7a"/>
+<rect x="380" y="172" width="250" height="160" rx="10" fill="#eaf2fb" stroke="#2b6cb0" stroke-width="1.5"/>
+<text x="505" y="214" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="600">Netz</text>
+<text x="505" y="238" font-size="12" fill="#5f6b7a" text-anchor="middle">Fourier-Features für Ort und Datum,</text>
+<text x="505" y="256" font-size="12" fill="#5f6b7a" text-anchor="middle">4 Schichten</text>
+<text x="505" y="284" font-size="12" fill="#5f6b7a" text-anchor="middle">Medium: 99 201 Gewichte, 194 KB</text>
+<text x="505" y="302" font-size="12" fill="#5f6b7a" text-anchor="middle">für 14,9 Millionen Werte</text>
+<line x1="630" x2="700" y1="252" y2="252" stroke="#5f6b7a" stroke-width="1.6"/>
+<polygon points="708,252 698,246 698,258" fill="#5f6b7a"/>
+<rect x="708" y="204" width="204" height="96" rx="10" fill="#fdf0e6" stroke="#e8833a" stroke-width="1.5"/>
+<text x="810" y="240" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="600">Abweichung</text>
+<text x="810" y="262" font-size="12" fill="#5f6b7a" text-anchor="middle">in °C gegen 1951–1980,</text>
+<text x="810" y="280" font-size="12" fill="#5f6b7a" text-anchor="middle">z. B. +1,5 °C</text>
+</svg>

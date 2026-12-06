@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 940 430" width="940" height="430" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Fehler pro Größe: ein Netz, drei Netze, ein Netz nur für eine Größe">
+<rect width="940" height="430" rx="12" fill="#ffffff"/>
+<text x="28.0" y="40.0" font-size="19" fill="#1f2933" font-weight="600">Was ein gemeinsames Netz bringt und kostet</text>
+<text x="28.0" y="64.0" font-size="13.5" fill="#5f6b7a">RMSE pro Größe, Vorlage Medium, 6 000 Schritte, je drei Läufe (Balken: Mittel, Strich: kleinster bis größter).</text>
+<text x="60" y="104" font-size="14" fill="#1f2933" font-weight="600">Temperatur in °C</text>
+<line x1="60" y1="330.0" x2="280" y2="330.0" stroke="#e3e8ef"/>
+<text x="54" y="334.0" font-size="11" fill="#5f6b7a" text-anchor="end">0,0</text>
+<line x1="60" y1="277.5" x2="280" y2="277.5" stroke="#e3e8ef"/>
+<text x="54" y="281.5" font-size="11" fill="#5f6b7a" text-anchor="end">0,3</text>
+<line x1="60" y1="225.0" x2="280" y2="225.0" stroke="#e3e8ef"/>
+<text x="54" y="229.0" font-size="11" fill="#5f6b7a" text-anchor="end">0,6</text>
+<line x1="60" y1="172.5" x2="280" y2="172.5" stroke="#e3e8ef"/>
+<text x="54" y="176.5" font-size="11" fill="#5f6b7a" text-anchor="end">0,9</text>
+<line x1="60" y1="120.0" x2="280" y2="120.0" stroke="#e3e8ef"/>
+<text x="54" y="124.0" font-size="11" fill="#5f6b7a" text-anchor="end">1,2</text>
+<rect x="76" y="149.6" width="46" height="180.4" fill="#e8833a"/>
+<line x1="99" y1="152.4" x2="99" y2="144.5" stroke="#1f2933" stroke-width="1.5"/>
+<text x="99" y="141.6" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">1,03</text>
+<rect x="146" y="160.5" width="46" height="169.5" fill="#2b6cb0"/>
+<line x1="169" y1="163.6" x2="169" y2="155.9" stroke="#1f2933" stroke-width="1.5"/>
+<text x="169" y="152.5" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">0,97</text>
+<rect x="216" y="192.7" width="46" height="137.3" fill="#9aa5b1"/>
+<line x1="239" y1="197.5" x2="239" y2="186.3" stroke="#1f2933" stroke-width="1.5"/>
+<text x="239" y="184.7" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">0,78</text>
+<line x1="60" y1="330.0" x2="280" y2="330.0" stroke="#9aa5b1"/>
+<text x="355" y="104" font-size="14" fill="#1f2933" font-weight="600">Niederschlag in mm</text>
+<line x1="355" y1="330.0" x2="575" y2="330.0" stroke="#e3e8ef"/>
+<text x="349" y="334.0" font-size="11" fill="#5f6b7a" text-anchor="end">0</text>
+<line x1="355" y1="288.0" x2="575" y2="288.0" stroke="#e3e8ef"/>
+<text x="349" y="292.0" font-size="11" fill="#5f6b7a" text-anchor="end">2</text>
+<line x1="355" y1="246.0" x2="575" y2="246.0" stroke="#e3e8ef"/>
+<text x="349" y="250.0" font-size="11" fill="#5f6b7a" text-anchor="end">4</text>
+<line x1="355" y1="204.0" x2="575" y2="204.0" stroke="#e3e8ef"/>
+<text x="349" y="208.0" font-size="11" fill="#5f6b7a" text-anchor="end">6</text>
+<line x1="355" y1="162.0" x2="575" y2="162.0" stroke="#e3e8ef"/>
+<text x="349" y="166.0" font-size="11" fill="#5f6b7a" text-anchor="end">8</text>
+<line x1="355" y1="120.0" x2="575" y2="120.0" stroke="#e3e8ef"/>
+<text x="349" y="124.0" font-size="11" fill="#5f6b7a" text-anchor="end">10</text>
+<rect x="371" y="181.0" width="46" height="149.0" fill="#e8833a"/>
+<line x1="394" y1="186.7" x2="394" y2="175.9" stroke="#1f2933" stroke-width="1.5"/>
+<text x="394" y="173.0" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">7,1</text>
+<rect x="441" y="155.5" width="46" height="174.5" fill="#2b6cb0"/>
+<line x1="464" y1="160.4" x2="464" y2="148.7" stroke="#1f2933" stroke-width="1.5"/>
+<text x="464" y="147.5" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">8,3</text>
+<rect x="511" y="215.4" width="46" height="114.6" fill="#9aa5b1"/>
+<line x1="534" y1="219.8" x2="534" y2="213.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="534" y="207.4" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">5,5</text>
+<line x1="355" y1="330.0" x2="575" y2="330.0" stroke="#9aa5b1"/>
+<text x="650" y="104" font-size="14" fill="#1f2933" font-weight="600">Höhe in m</text>
+<line x1="650" y1="330.0" x2="870" y2="330.0" stroke="#e3e8ef"/>
+<text x="644" y="334.0" font-size="11" fill="#5f6b7a" text-anchor="end">0</text>
+<line x1="650" y1="277.5" x2="870" y2="277.5" stroke="#e3e8ef"/>
+<text x="644" y="281.5" font-size="11" fill="#5f6b7a" text-anchor="end">15</text>
+<line x1="650" y1="225.0" x2="870" y2="225.0" stroke="#e3e8ef"/>
+<text x="644" y="229.0" font-size="11" fill="#5f6b7a" text-anchor="end">30</text>
+<line x1="650" y1="172.5" x2="870" y2="172.5" stroke="#e3e8ef"/>
+<text x="644" y="176.5" font-size="11" fill="#5f6b7a" text-anchor="end">45</text>
+<line x1="650" y1="120.0" x2="870" y2="120.0" stroke="#e3e8ef"/>
+<text x="644" y="124.0" font-size="11" fill="#5f6b7a" text-anchor="end">60</text>
+<rect x="666" y="140.8" width="46" height="189.2" fill="#e8833a"/>
+<line x1="689" y1="144.2" x2="689" y2="138.4" stroke="#1f2933" stroke-width="1.5"/>
+<text x="689" y="132.8" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">54</text>
+<rect x="736" y="167.7" width="46" height="162.3" fill="#2b6cb0"/>
+<line x1="759" y1="172.0" x2="759" y2="162.6" stroke="#1f2933" stroke-width="1.5"/>
+<text x="759" y="159.7" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">46</text>
+<rect x="806" y="225.9" width="46" height="104.1" fill="#9aa5b1"/>
+<line x1="829" y1="226.7" x2="829" y2="225.0" stroke="#1f2933" stroke-width="1.5"/>
+<text x="829" y="217.9" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">30</text>
+<line x1="650" y1="330.0" x2="870" y2="330.0" stroke="#9aa5b1"/>
+<rect x="60" y="359" width="14" height="14" fill="#e8833a"/>
+<text x="80" y="370" font-size="12.5" fill="#1f2933">Ein Netz, 25 Ausgaben</text>
+<rect x="320" y="359" width="14" height="14" fill="#2b6cb0"/>
+<text x="340" y="370" font-size="12.5" fill="#1f2933">Drei getrennte Netze</text>
+<rect x="580" y="359" width="14" height="14" fill="#9aa5b1"/>
+<text x="600" y="370" font-size="12.5" fill="#1f2933">Nur diese Größe, ganzes Netz</text>
+<text x="60" y="400" font-size="12.5" fill="#5f6b7a">Die ersten beiden Varianten speichern alle drei Größen in gut 520 KB. Grau: 520 KB nur für eine Größe – für alle drei dreimal so viel.</text>
+</svg>
