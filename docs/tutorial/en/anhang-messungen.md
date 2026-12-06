@@ -94,6 +94,9 @@ Some chapters contain their own measurements for a particular question. They wer
 | [14](14-orthofotos-in-utm.md) | aerial photo as a network f(E, N) against JPEG of the same size: PSNR after 1 000, 3 000 and 6 000 steps | DOP40 orthophoto, 1 250 × 1 250 pixels; *Small* three runs, otherwise mostly one run |
 | [15](15-gebaeude-als-3d-feld.md) | buildings as a distance field: IoU and surface offset; limiting the distance | LoD2, 300 m × 300 m around the cathedral, 1 m grid; three runs per setting |
 | [16](16-gaussian-splatting.md) | Gaussians against network and JPEG at the same file size: PSNR of the aerial photo, IoU and offset of the buildings | as chapters 14 and 15; one run each |
+| [17](17-zeitreihen.md) | network f(x, y, z, t) against a line per cell: single months, curve of the Earth's temperature, trend map; only 2025 against 1950 to 2026 | GISTEMP 2° × 2°, January 1950 to September 2026; *Small*, *Medium*, *Large* with 2 000 and 6 000 steps; one run each |
+| [18](18-klimagroessen.md) | one network with 25 outputs against three separate networks with the same number of weights in total; common scale and square root for precipitation | University of Delaware 1981–2010 and ETOPO 2022, 0.5°; 2 000 and 6 000 steps; three runs per row |
+| [19](19-wetterstationen.md) | mean, IDW, kriging and network, with and without elevation: RMSE at test stations; error against the number of steps; warming from 1961–1990 to 1991–2020 | 1 090 DWD stations, one fifth as test stations each time; ten splits; network with 1 000 steps |
 
 The numbers in the chapters therefore differ from the main table by a few metres. For example, the standard example in chapter 10 has a weighted RMSE of 245 m, *Fourier MLP + context field* 191 m instead of 186 m; chapter 8 gives 245 m and 185 m. Such differences are within the variation from run to run.
 
@@ -118,6 +121,6 @@ A single run in the app will not give exactly the same numbers as here, because 
 
 ---
 
-[Overview](README.md) · Back: [Chapter 16 · Gaussian splatting](16-gaussian-splatting.md)
+[Overview](README.md) · Back: [Chapter 19 · Weather stations: network against kriging](19-wetterstationen.md)
 
 *This tutorial was created by Gerhard Völkl using Claude Code (Anthropic). It is meant to help you learn more about storing geodata in neural networks. Suggestions for improvement are welcome at gkvoelkl@nelson-games.de.*

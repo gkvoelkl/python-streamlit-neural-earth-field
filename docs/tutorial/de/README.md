@@ -62,6 +62,14 @@ Diese Kapitel verlassen die Kugel: ein Quadratkilometer der Regensburger Altstad
 15. [Gebäude als 3D-Feld](15-gebaeude-als-3d-feld.md)
 16. [Gaussian Splatting](16-gaussian-splatting.md)
 
+### Klima
+
+Diese Kapitel kehren zu Klimadaten zurück und nehmen Neues hinzu: die Zeit als vierte Eingabe, mehrere Größen in einem Netz und Messstationen statt eines Gitters.
+
+17. [Zeitreihen: die Erwärmung seit 1950](17-zeitreihen.md)
+18. [Mehrere Klimagrößen in einem Netz](18-klimagroessen.md)
+19. [Wetterstationen: Netz gegen Kriging](19-wetterstationen.md)
+
 **Anhang**
 
 - [Messungen](anhang-messungen.md)
